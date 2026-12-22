@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+scorer_results/
+# the trained model is rebuilt by train_model.py / notebook 05; it is not kept in git
+*.joblib
+*.log
